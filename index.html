@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tienda virtual ComfyCat">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animaciones.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="icon" type="image/png" href="img/patita-cursor.png">
+    <title>ComfyCat | Muebles para gatos</title>
+    <script type="module" src="js/main.js"></script>
+</head>
+
+<body data-base="./" data-pagina="inicio">
+    <div id="componente-navbar"></div>
+    <main>
+        <section id="encabezado" aria-labelledby="encabezado-titulo">
+            <div class="encabezado-contenido">
+                <p class="encabezado-etiqueta">Comodidad en casa. Felicidad felina.</p>
+                <h1 id="encabezado-titulo">Su rincón favorito.<br><span>Tu hogar, más gatuno.</span></h1>
+                <p class="encabezado-descripcion">Repisas para explorar, rascadores para jugar y espacios para descansar.
+                    Dale a tu gato un mundo que pueda hacer suyo.</p>
+                <div class="encabezado-acciones">
+                    <a href="#productos" class="boton encabezado-boton">Explorar productos</a>
+                    <a href="paginas/contacto.html" class="boton encabezado-boton encabezado-boton-secundario">Encuentra su espacio ideal</a>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="productos" aria-labelledby="productos-titulo">
+            <h2 id="productos-titulo">Nuestros productos</h2>
+            <p id="catalogo-ayuda" class="catalogo-ayuda">Desliza para ver todas las categorías.</p>
+            <div id="lista-productos" class="product-grid" tabindex="0" role="region" aria-label="Categorías de productos" aria-describedby="catalogo-ayuda">
+            </div>
+        </section>
+
+
+    </main>
+    <div id="componente-footer"></div>
+    <div id="componente-boton"></div>
+
+</body>
+
+</html>
